@@ -23,9 +23,13 @@ section h2{font-family:"Playfair Display",Georgia,serif;color:#0b4f45;font-size:
 .card{background:#fffdf7;border:2px solid #e8c766;border-radius:20px;padding:22px 12px;font-weight:600}
 .card .icon{font-size:32px;display:block;margin-bottom:8px}
 .btn{display:inline-block;background:#b3123f;color:#fff;text-decoration:none;font-weight:600;padding:15px 32px;border-radius:999px;margin-top:10px}
+.btn-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.btn-row .btn{flex:1 1 220px;max-width:320px;margin-top:0;text-align:center}
+.btn-wa{background:#25d366;color:#07332f}
 footer{background:#07332f;color:#fff8ec;text-align:center;padding:32px 24px}
 footer a{color:#ffe9a8}
 .brand{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#e8c766;margin-top:14px}
+@media(max-width:560px){.btn-row{flex-direction:column;align-items:stretch}.btn-row .btn{max-width:none;width:100%}}
 @media(max-width:420px){.hero h1{font-size:34px}}
 </style>
 </head>
@@ -51,8 +55,11 @@ footer a{color:#ffe9a8}
 </section>
 <section>
   <h2>Order Karne Ke Liye</h2>
-  <p>Instagram par DM karein — <strong>"UTSAV"</strong> likh kar bhejein.</p>
-  <a class="btn" href="https://instagram.com/utsav_invite_studio">DM "UTSAV" — @utsav_invite_studio</a>
+  <p>Instagram par DM karein ya WhatsApp par message karein — <strong>"UTSAV"</strong> likh kar bhejein.</p>
+  <div class="btn-row">
+    <a class="btn" href="https://instagram.com/utsav_invite_studio">DM "UTSAV" — @utsav_invite_studio</a>
+    <a class="btn btn-wa" href="https://wa.me/918989922005?text=UTSAV%20%E2%80%94%20mujhe%20invitation%20order%20karna%20hai">WhatsApp par order karein</a>
+  </div>
 </section>
 <footer>
   <p><a href="https://instagram.com/utsav_invite_studio">@utsav_invite_studio</a></p>
